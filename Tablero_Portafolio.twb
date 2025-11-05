@@ -1,0 +1,2170 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0818.1050                               -->
+<workbook original-version='18.1' source-build='2025.2.2 (20252.25.0818.1050)' source-platform='win' version='18.1' xml:base='https://localhost:8080' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location derived-from='https://public.tableau.com/workbooks/Tablero_Portafolio?rev=1.0' id='Tablero_Portafolio' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='train_dataset' inline='true' name='federated.0m21587023a0ep19sh0dh0j8uxxa' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='train_dataset' name='textscan.0hhfjrw1kiid5i1cfosmy13yxva9'>
+            <connection class='textscan' directory='C:/Users/andre/OneDrive/Documentos/TEC/7semestre/BigData/payments_dataset' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0hhfjrw1kiid5i1cfosmy13yxva9' name='train_dataset.csv' table='[train_dataset#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+            <column datatype='integer' name='payment_id' ordinal='0' />
+            <column datatype='integer' name='payment_amount' ordinal='1' />
+            <column datatype='integer' name='payment_number' ordinal='2' />
+            <column datatype='string' name='address_full' ordinal='3' />
+            <column datatype='string' name='address_country' ordinal='4' />
+            <column datatype='string' name='address_state' ordinal='5' />
+            <column datatype='string' name='address_city' ordinal='6' />
+            <column datatype='integer' name='zip_code' ordinal='7' />
+            <column datatype='string' name='payment_day' ordinal='8' />
+            <column datatype='string' name='payment_month' ordinal='9' />
+            <column datatype='integer' name='payment_year' ordinal='10' />
+            <column datatype='string' name='publication_day' ordinal='11' />
+            <column datatype='string' name='publication_month' ordinal='12' />
+            <column datatype='integer' name='publication_year' ordinal='13' />
+            <column datatype='string' name='change_type' ordinal='14' />
+            <column datatype='string' name='indicator_third_party' ordinal='15' />
+            <column datatype='string' name='indicator_related_product' ordinal='16' />
+            <column datatype='string' name='indicator_covered' ordinal='17' />
+            <column datatype='string' name='identity_type' ordinal='18' />
+            <column datatype='string' name='first_name' ordinal='19' />
+            <column datatype='string' name='last_name' ordinal='20' />
+            <column datatype='string' name='manufacturer_name' ordinal='21' />
+            <column datatype='string' name='manufacturer_state' ordinal='22' />
+            <column datatype='string' name='manufacturer_country' ordinal='23' />
+            <column datatype='string' name='payment_form' ordinal='24' />
+            <column datatype='string' name='payment_nature' ordinal='25' />
+            <column datatype='string' name='product_type' ordinal='26' />
+            <column datatype='string' name='therapeutic_area' ordinal='27' />
+            <column datatype='string' name='product_name' ordinal='28' />
+            <column datatype='string' name='primary_type' ordinal='29' />
+            <column datatype='string' name='specialty_group' ordinal='30' />
+            <column datatype='string' name='subspecialty' ordinal='31' />
+            <column datatype='string' name='license_code' ordinal='32' />
+            <column datatype='string' name='updated_at' ordinal='33' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_MX&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>payment_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[payment_id]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>payment_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>payment_amount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[payment_amount]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>payment_amount</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>payment_number</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[payment_number]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>payment_number</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>address_full</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[address_full]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>address_full</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>address_country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[address_country]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>address_country</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>address_state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[address_state]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>address_state</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>address_city</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[address_city]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>address_city</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>zip_code</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[zip_code]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>zip_code</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>payment_day</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[payment_day]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>payment_day</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>payment_month</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[payment_month]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>payment_month</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>payment_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[payment_year]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>payment_year</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>publication_day</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[publication_day]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>publication_day</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>publication_month</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[publication_month]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>publication_month</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>publication_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[publication_year]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>publication_year</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>change_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[change_type]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>change_type</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>indicator_third_party</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[indicator_third_party]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>indicator_third_party</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>indicator_related_product</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[indicator_related_product]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>indicator_related_product</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>indicator_covered</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[indicator_covered]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>indicator_covered</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>identity_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[identity_type]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>identity_type</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>first_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[first_name]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>first_name</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>last_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[last_name]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>last_name</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>manufacturer_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[manufacturer_name]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>manufacturer_name</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>manufacturer_state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[manufacturer_state]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>manufacturer_state</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>manufacturer_country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[manufacturer_country]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>manufacturer_country</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>payment_form</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[payment_form]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>payment_form</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>payment_nature</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[payment_nature]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>payment_nature</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[product_type]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>product_type</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>therapeutic_area</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[therapeutic_area]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>therapeutic_area</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[product_name]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>product_name</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>primary_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[primary_type]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>primary_type</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>specialty_group</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[specialty_group]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>specialty_group</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>subspecialty</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[subspecialty]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>subspecialty</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>license_code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[license_code]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>license_code</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>updated_at</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[updated_at]</local-name>
+            <parent-name>[train_dataset.csv]</parent-name>
+            <remote-alias>updated_at</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='train_dataset.csv' datatype='table' name='[__tableau_internal_object_id__].[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]' role='measure' type='quantitative' />
+      <column caption='Address City' datatype='string' name='[address_city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Address Country' datatype='string' name='[address_country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal'>
+        <semantic-values semantic-role='[Country].[Name]'>
+          <semantic-value key='&quot;KOREA (DEMOCR&quot;' value='&quot;Corea del Norte&quot;' />
+          <semantic-value key='&quot;KOREA (REPUBL&quot;' value='&quot;Corea del Sur&quot;' />
+          <semantic-value key='&quot;UNITED ARAB E&quot;' value='&quot;Emiratos Árabes Unidos&quot;' />
+        </semantic-values>
+      </column>
+      <column caption='Address Full' datatype='string' name='[address_full]' role='dimension' type='nominal' />
+      <column caption='Address State' datatype='string' name='[address_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Change Type' datatype='string' name='[change_type]' role='dimension' type='nominal' />
+      <column caption='First Name' datatype='string' name='[first_name]' role='dimension' type='nominal' />
+      <column caption='Identity Type' datatype='string' name='[identity_type]' role='dimension' type='nominal' />
+      <column caption='Indicator Covered' datatype='string' name='[indicator_covered]' role='dimension' type='nominal' />
+      <column caption='Indicator Related Product' datatype='string' name='[indicator_related_product]' role='dimension' type='nominal' />
+      <column caption='Indicator Third Party' datatype='string' name='[indicator_third_party]' role='dimension' type='nominal' />
+      <column caption='Last Name' datatype='string' name='[last_name]' role='dimension' type='nominal' />
+      <column caption='License Code' datatype='string' name='[license_code]' role='dimension' type='nominal' />
+      <column caption='Manufacturer Country' datatype='string' name='[manufacturer_country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal'>
+        <semantic-values semantic-role='[Country].[Name]'>
+          <semantic-value key='&quot;CAYMAN ISLAND&quot;' value='&quot;Islas Caimán&quot;' />
+          <semantic-value key='&quot;KOREA (REPUBL&quot;' value='&quot;Corea del Sur&quot;' />
+          <semantic-value key='&quot;UNITED ARAB E&quot;' value='&quot;Emiratos Árabes Unidos&quot;' />
+        </semantic-values>
+      </column>
+      <column caption='Manufacturer Name' datatype='string' name='[manufacturer_name]' role='dimension' type='nominal' />
+      <column caption='Manufacturer State' datatype='string' name='[manufacturer_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Payment Amount' datatype='integer' name='[payment_amount]' role='measure' type='quantitative' />
+      <column caption='Payment Day' datatype='string' name='[payment_day]' role='dimension' type='nominal' />
+      <column caption='Payment Form' datatype='string' name='[payment_form]' role='dimension' type='nominal' />
+      <column caption='Payment Id' datatype='integer' name='[payment_id]' role='dimension' type='ordinal' />
+      <column caption='Payment Month' datatype='string' name='[payment_month]' role='dimension' type='nominal' />
+      <column caption='Payment Nature' datatype='string' name='[payment_nature]' role='dimension' type='nominal' />
+      <column caption='Payment Number' datatype='integer' name='[payment_number]' role='dimension' type='ordinal' />
+      <column caption='Payment Year' datatype='integer' name='[payment_year]' role='dimension' type='quantitative' />
+      <column caption='Primary Type' datatype='string' name='[primary_type]' role='dimension' type='nominal' />
+      <column caption='Product Name' datatype='string' name='[product_name]' role='dimension' type='nominal' />
+      <column caption='Product Type' datatype='string' name='[product_type]' role='dimension' type='nominal' />
+      <column caption='Publication Day' datatype='string' name='[publication_day]' role='dimension' type='nominal' />
+      <column caption='Publication Month' datatype='string' name='[publication_month]' role='dimension' type='nominal' />
+      <column caption='Publication Year' datatype='integer' name='[publication_year]' role='dimension' type='quantitative' />
+      <column caption='Specialty Group' datatype='string' name='[specialty_group]' role='dimension' type='nominal' />
+      <column caption='Subspecialty' datatype='string' name='[subspecialty]' role='dimension' type='nominal' />
+      <column caption='Therapeutic Area' datatype='string' name='[therapeutic_area]' role='dimension' type='nominal' />
+      <column caption='Updated At' datatype='string' name='[updated_at]' role='dimension' type='nominal' />
+      <column aggregation='Sum' caption='Zip Code' datatype='integer' default-format='*00000' name='[zip_code]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <column-instance column='[payment_form]' derivation='None' name='[none:payment_form:nk]' pivot='key' type='nominal' />
+      <column-instance column='[product_type]' derivation='None' name='[none:product_type:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='C:/Users/andre/OneDrive/Documentos/TEC/7semestre/BigData/Tablero_Portafolio.twb archivos/Data/TableauTemp/#TableauTemp_08egf2a0mknbfu1dkonsn1m6zysx.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/03/2025 01:38:34 AM' username=''>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>payment_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[payment_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>payment_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12290602</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>payment_amount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[payment_amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>payment_amount</remote-alias>
+              <ordinal>1</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9623</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>payment_number</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[payment_number]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>payment_number</remote-alias>
+              <ordinal>2</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>31</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>address_full</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[address_full]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>address_full</remote-alias>
+              <ordinal>3</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>719501</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>address_country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[address_country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>address_country</remote-alias>
+              <ordinal>4</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1588</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>address_state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[address_state]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>address_state</remote-alias>
+              <ordinal>5</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>55</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>address_city</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[address_city]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>address_city</remote-alias>
+              <ordinal>6</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>19569</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>zip_code</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[zip_code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>zip_code</remote-alias>
+              <ordinal>7</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>37514</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>payment_day</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[payment_day]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>payment_day</remote-alias>
+              <ordinal>8</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>payment_month</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[payment_month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>payment_month</remote-alias>
+              <ordinal>9</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>payment_year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[payment_year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>payment_year</remote-alias>
+              <ordinal>10</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>publication_day</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[publication_day]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>publication_day</remote-alias>
+              <ordinal>11</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>publication_month</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[publication_month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>publication_month</remote-alias>
+              <ordinal>12</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>publication_year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[publication_year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>publication_year</remote-alias>
+              <ordinal>13</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>change_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[change_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>change_type</remote-alias>
+              <ordinal>14</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>indicator_third_party</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[indicator_third_party]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>indicator_third_party</remote-alias>
+              <ordinal>15</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>indicator_related_product</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[indicator_related_product]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>indicator_related_product</remote-alias>
+              <ordinal>16</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>indicator_covered</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[indicator_covered]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>indicator_covered</remote-alias>
+              <ordinal>17</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>identity_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[identity_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>identity_type</remote-alias>
+              <ordinal>18</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>first_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[first_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>first_name</remote-alias>
+              <ordinal>19</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>201297</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>last_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[last_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>last_name</remote-alias>
+              <ordinal>20</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>338201</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>manufacturer_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[manufacturer_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>manufacturer_name</remote-alias>
+              <ordinal>21</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2268</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>manufacturer_state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[manufacturer_state]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>manufacturer_state</remote-alias>
+              <ordinal>22</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>manufacturer_country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[manufacturer_country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>manufacturer_country</remote-alias>
+              <ordinal>23</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>13</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>payment_form</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[payment_form]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>payment_form</remote-alias>
+              <ordinal>24</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>payment_nature</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[payment_nature]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>payment_nature</remote-alias>
+              <ordinal>25</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>13</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>product_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[product_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>product_type</remote-alias>
+              <ordinal>26</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>therapeutic_area</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[therapeutic_area]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>therapeutic_area</remote-alias>
+              <ordinal>27</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2230</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>product_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[product_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>product_name</remote-alias>
+              <ordinal>28</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8806</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>primary_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[primary_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>primary_type</remote-alias>
+              <ordinal>29</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>specialty_group</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[specialty_group]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>specialty_group</remote-alias>
+              <ordinal>30</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>subspecialty</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[subspecialty]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>subspecialty</remote-alias>
+              <ordinal>31</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>261</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>license_code</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[license_code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>license_code</remote-alias>
+              <ordinal>32</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>59</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>updated_at</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[updated_at]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>updated_at</remote-alias>
+              <ordinal>33</ordinal>
+              <family>train_dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[train_dataset.csv_AEA3501895E443E3A76F96AA752F587B]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:payment_form:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;CASH&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;STOCK OPTION&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;STOCK&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;ITEMS OR SERVICES&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;STOCK, STOCK OPTION, OR AN&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;DIVIDEND, PROFIT OR OTHER&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:product_type:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;BIOLOGICAL&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;UNKNOWN&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;MEDICAL SU&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;DRUG&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;DEVICE&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Estados Unidos Mexicanos&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='train_dataset.csv' id='train_dataset.csv_AEA3501895E443E3A76F96AA752F587B'>
+            <properties context=''>
+              <relation connection='textscan.0hhfjrw1kiid5i1cfosmy13yxva9' name='train_dataset.csv' table='[train_dataset#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+                  <column datatype='integer' name='payment_id' ordinal='0' />
+                  <column datatype='integer' name='payment_amount' ordinal='1' />
+                  <column datatype='integer' name='payment_number' ordinal='2' />
+                  <column datatype='string' name='address_full' ordinal='3' />
+                  <column datatype='string' name='address_country' ordinal='4' />
+                  <column datatype='string' name='address_state' ordinal='5' />
+                  <column datatype='string' name='address_city' ordinal='6' />
+                  <column datatype='integer' name='zip_code' ordinal='7' />
+                  <column datatype='string' name='payment_day' ordinal='8' />
+                  <column datatype='string' name='payment_month' ordinal='9' />
+                  <column datatype='integer' name='payment_year' ordinal='10' />
+                  <column datatype='string' name='publication_day' ordinal='11' />
+                  <column datatype='string' name='publication_month' ordinal='12' />
+                  <column datatype='integer' name='publication_year' ordinal='13' />
+                  <column datatype='string' name='change_type' ordinal='14' />
+                  <column datatype='string' name='indicator_third_party' ordinal='15' />
+                  <column datatype='string' name='indicator_related_product' ordinal='16' />
+                  <column datatype='string' name='indicator_covered' ordinal='17' />
+                  <column datatype='string' name='identity_type' ordinal='18' />
+                  <column datatype='string' name='first_name' ordinal='19' />
+                  <column datatype='string' name='last_name' ordinal='20' />
+                  <column datatype='string' name='manufacturer_name' ordinal='21' />
+                  <column datatype='string' name='manufacturer_state' ordinal='22' />
+                  <column datatype='string' name='manufacturer_country' ordinal='23' />
+                  <column datatype='string' name='payment_form' ordinal='24' />
+                  <column datatype='string' name='payment_nature' ordinal='25' />
+                  <column datatype='string' name='product_type' ordinal='26' />
+                  <column datatype='string' name='therapeutic_area' ordinal='27' />
+                  <column datatype='string' name='product_name' ordinal='28' />
+                  <column datatype='string' name='primary_type' ordinal='29' />
+                  <column datatype='string' name='specialty_group' ordinal='30' />
+                  <column datatype='string' name='subspecialty' ordinal='31' />
+                  <column datatype='string' name='license_code' ordinal='32' />
+                  <column datatype='string' name='updated_at' ordinal='33' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Hoja 6'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Tablero_Portafolio/Hoja6?rev=' id='123230347' path='/workbooks/Tablero_Portafolio' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='train_dataset' name='federated.0m21587023a0ep19sh0dh0j8uxxa' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0m21587023a0ep19sh0dh0j8uxxa'>
+            <column-instance column='[payment_amount]' derivation='Count' name='[cnt:payment_amount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[product_type]' derivation='None' name='[none:product_type:nk]' pivot='key' type='nominal' />
+            <column caption='Payment Amount' datatype='integer' name='[payment_amount]' role='measure' type='quantitative' />
+            <column caption='Product Type' datatype='string' name='[product_type]' role='dimension' type='nominal' />
+            <column-instance column='[payment_amount]' derivation='Sum' name='[sum:payment_amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:product_type:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0m21587023a0ep19sh0dh0j8uxxa].[cnt:payment_amount:qk]</rows>
+        <cols>[federated.0m21587023a0ep19sh0dh0j8uxxa].[sum:payment_amount:qk]</cols>
+      </table>
+      <simple-id uuid='{F8B74515-A0F0-4497-8A0B-0C3FC49B9069}' />
+    </worksheet>
+    <worksheet name='Pago hecho en USD por país'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Tablero_Portafolio/PagohechoenUSDporpas?rev=' id='123230345' path='/workbooks/Tablero_Portafolio' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='train_dataset' name='federated.0m21587023a0ep19sh0dh0j8uxxa' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0m21587023a0ep19sh0dh0j8uxxa'>
+            <column caption='Manufacturer Country' datatype='string' name='[manufacturer_country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal'>
+              <semantic-values semantic-role='[Country].[Name]'>
+                <semantic-value key='&quot;CAYMAN ISLAND&quot;' value='&quot;Islas Caimán&quot;' />
+                <semantic-value key='&quot;KOREA (REPUBL&quot;' value='&quot;Corea del Sur&quot;' />
+                <semantic-value key='&quot;UNITED ARAB E&quot;' value='&quot;Emiratos Árabes Unidos&quot;' />
+              </semantic-values>
+            </column>
+            <column-instance column='[manufacturer_country]' derivation='None' name='[none:manufacturer_country:nk]' pivot='key' type='nominal' />
+            <column caption='Payment Amount' datatype='integer' name='[payment_amount]' role='measure' type='quantitative' />
+            <column-instance column='[payment_amount]' derivation='Sum' name='[sum:payment_amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0m21587023a0ep19sh0dh0j8uxxa].[Longitude (generated)]' field-type='quantitative' max='30894113.006798189' min='-27267582.640469957' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0m21587023a0ep19sh0dh0j8uxxa].[Latitude (generated)]' field-type='quantitative' max='18780326.958590697' min='-12865773.264769144' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Multipolygon' />
+            <encodings>
+              <color column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[sum:payment_amount:qk]' />
+              <lod column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:manufacturer_country:nk]' />
+              <geometry column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[Geometry (generated)]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0m21587023a0ep19sh0dh0j8uxxa].[Latitude (generated)]</rows>
+        <cols>[federated.0m21587023a0ep19sh0dh0j8uxxa].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{BAF4D0B5-E414-4F30-A95C-D3ED32D1BBA8}' />
+    </worksheet>
+    <worksheet name='Pago por mes y tipo de producto'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Tablero_Portafolio/Pagopormesytipodeproducto?rev=' id='123230346' path='/workbooks/Tablero_Portafolio' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='train_dataset' name='federated.0m21587023a0ep19sh0dh0j8uxxa' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0m21587023a0ep19sh0dh0j8uxxa'>
+            <column caption='Manufacturer Country' datatype='string' name='[manufacturer_country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal'>
+              <semantic-values semantic-role='[Country].[Name]'>
+                <semantic-value key='&quot;CAYMAN ISLAND&quot;' value='&quot;Islas Caimán&quot;' />
+                <semantic-value key='&quot;KOREA (REPUBL&quot;' value='&quot;Corea del Sur&quot;' />
+                <semantic-value key='&quot;UNITED ARAB E&quot;' value='&quot;Emiratos Árabes Unidos&quot;' />
+              </semantic-values>
+            </column>
+            <column-instance column='[manufacturer_country]' derivation='None' name='[none:manufacturer_country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[payment_month]' derivation='None' name='[none:payment_month:nk]' pivot='key' type='nominal' />
+            <column-instance column='[product_type]' derivation='None' name='[none:product_type:nk]' pivot='key' type='nominal' />
+            <column caption='Payment Amount' datatype='integer' name='[payment_amount]' role='measure' type='quantitative' />
+            <column caption='Payment Month' datatype='string' name='[payment_month]' role='dimension' type='nominal' />
+            <column caption='Product Type' datatype='string' name='[product_type]' role='dimension' type='nominal' />
+            <column-instance column='[payment_amount]' derivation='Sum' name='[sum:payment_amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:manufacturer_country:nk]'>
+            <groupfilter function='level-members' level='[none:manufacturer_country:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:manufacturer_country:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:product_type:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0m21587023a0ep19sh0dh0j8uxxa].[sum:payment_amount:qk]</rows>
+        <cols>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:payment_month:nk]</cols>
+      </table>
+      <simple-id uuid='{23D05B3B-6F92-4E25-98EC-B33B02370B97}' />
+    </worksheet>
+    <worksheet name='Pago por tipo primario y forma de pago'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Tablero_Portafolio/Pagoportipoprimarioyformadepago?rev=' id='123230348' path='/workbooks/Tablero_Portafolio' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='train_dataset' name='federated.0m21587023a0ep19sh0dh0j8uxxa' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0m21587023a0ep19sh0dh0j8uxxa'>
+            <column caption='Identity Type' datatype='string' name='[identity_type]' role='dimension' type='nominal' />
+            <column caption='Indicator Related Product' datatype='string' name='[indicator_related_product]' role='dimension' type='nominal' />
+            <column-instance column='[identity_type]' derivation='None' name='[none:identity_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[indicator_related_product]' derivation='None' name='[none:indicator_related_product:nk]' pivot='key' type='nominal' />
+            <column-instance column='[payment_form]' derivation='None' name='[none:payment_form:nk]' pivot='key' type='nominal' />
+            <column-instance column='[primary_type]' derivation='None' name='[none:primary_type:nk]' pivot='key' type='nominal' />
+            <column caption='Payment Amount' datatype='integer' name='[payment_amount]' role='measure' type='quantitative' />
+            <column caption='Payment Form' datatype='string' name='[payment_form]' role='dimension' type='nominal' />
+            <column caption='Primary Type' datatype='string' name='[primary_type]' role='dimension' type='nominal' />
+            <column-instance column='[payment_amount]' derivation='Sum' name='[sum:payment_amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:identity_type:nk]'>
+            <groupfilter function='level-members' level='[none:identity_type:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:indicator_related_product:nk]'>
+            <groupfilter function='level-members' level='[none:indicator_related_product:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:identity_type:nk]</column>
+            <column>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:indicator_related_product:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:payment_form:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0m21587023a0ep19sh0dh0j8uxxa].[sum:payment_amount:qk]</rows>
+        <cols>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:primary_type:nk]</cols>
+      </table>
+      <simple-id uuid='{C6B2268E-72EE-4FB7-81C0-F79B7B31D1B7}' />
+    </worksheet>
+    <worksheet name='Pago recibido en USD por país'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Tablero_Portafolio/PagorecibidoenUSDporpas?rev=' id='123230344' path='/workbooks/Tablero_Portafolio' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='train_dataset' name='federated.0m21587023a0ep19sh0dh0j8uxxa' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0m21587023a0ep19sh0dh0j8uxxa'>
+            <column caption='Address Country' datatype='string' name='[address_country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal'>
+              <semantic-values semantic-role='[Country].[Name]'>
+                <semantic-value key='&quot;KOREA (DEMOCR&quot;' value='&quot;Corea del Norte&quot;' />
+                <semantic-value key='&quot;KOREA (REPUBL&quot;' value='&quot;Corea del Sur&quot;' />
+                <semantic-value key='&quot;UNITED ARAB E&quot;' value='&quot;Emiratos Árabes Unidos&quot;' />
+              </semantic-values>
+            </column>
+            <column-instance column='[address_country]' derivation='None' name='[none:address_country:nk]' pivot='key' type='nominal' />
+            <column caption='Payment Amount' datatype='integer' name='[payment_amount]' role='measure' type='quantitative' />
+            <column-instance column='[payment_amount]' derivation='Sum' name='[sum:payment_amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:address_country:nk]'>
+            <groupfilter function='union' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;AFGHANISTAN&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;ALAND ISLANDS&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;ARGENTINA&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;BERMUDA&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;BRAZIL&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;CANADA&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;CHILE&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;CHINA&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;COOK ISLANDS&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;GERMANY&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;GREAT BRITAIN&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;HONG KONG&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;INDIA&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;IRELAND&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;ISRAEL&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;ITALY&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;JAPAN&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;KOREA (DEMOCR&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;KOREA (REPUBL&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;LEBANON&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;MEXICO&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;NETHERLANDS&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;PAKISTAN&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;REUNION&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;SINGAPORE&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;SPAIN&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;TAIWAN&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;TURKEY&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;UNITED ARAB E&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;UNITED STATES&quot;' />
+              <groupfilter function='member' level='[none:address_country:nk]' member='&quot;VENEZUELA&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:address_country:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0m21587023a0ep19sh0dh0j8uxxa].[Longitude (generated)]' field-type='quantitative' max='23183629.077927187' min='-23261931.501052611' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0m21587023a0ep19sh0dh0j8uxxa].[Latitude (generated)]' field-type='quantitative' max='12776136.40490612' min='-8645296.6202465091' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Multipolygon' />
+            <encodings>
+              <color column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[sum:payment_amount:qk]' />
+              <lod column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:address_country:nk]' />
+              <geometry column='[federated.0m21587023a0ep19sh0dh0j8uxxa].[Geometry (generated)]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0m21587023a0ep19sh0dh0j8uxxa].[Latitude (generated)]</rows>
+        <cols>[federated.0m21587023a0ep19sh0dh0j8uxxa].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{0E9BAA55-2913-413B-8432-FE29767C8E2E}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Tablero_Portafolio/Dashboard1?rev=' id='123230349' path='/workbooks/Tablero_Portafolio' revision='' />
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='train_dataset' name='federated.0m21587023a0ep19sh0dh0j8uxxa' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0m21587023a0ep19sh0dh0j8uxxa'>
+        <column caption='Identity Type' datatype='string' name='[identity_type]' role='dimension' type='nominal' />
+        <column caption='Manufacturer Country' datatype='string' name='[manufacturer_country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal'>
+          <semantic-values semantic-role='[Country].[Name]'>
+            <semantic-value key='&quot;CAYMAN ISLAND&quot;' value='&quot;Islas Caimán&quot;' />
+            <semantic-value key='&quot;KOREA (REPUBL&quot;' value='&quot;Corea del Sur&quot;' />
+            <semantic-value key='&quot;UNITED ARAB E&quot;' value='&quot;Emiratos Árabes Unidos&quot;' />
+          </semantic-values>
+        </column>
+        <column-instance column='[identity_type]' derivation='None' name='[none:identity_type:nk]' pivot='key' type='nominal' />
+        <column-instance column='[manufacturer_country]' derivation='None' name='[none:manufacturer_country:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98002' id='7' param='horz' type-v2='layout-flow' w='99034' x='483' y='999'>
+            <zone h='98002' id='5' type-v2='layout-basic' w='89378' x='483' y='999'>
+              <zone h='49001' id='3' name='Pago hecho en USD por país' w='44689' x='45172' y='999'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='49001' id='9' name='Pago recibido en USD por país' w='44689' x='483' y='999'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='49001' id='10' name='Pago por mes y tipo de producto' w='44689' x='483' y='50000'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='49001' id='13' name='Pago por tipo primario y forma de pago' w='44689' x='45172' y='50000'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='98002' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='9656' x='89861' y='999'>
+              <zone h='2997' id='8' name='Pago hecho en USD por país' pane-specification-id='0' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[sum:payment_amount:qk]' type-v2='color' w='9656' x='89861' y='999'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='10113' id='11' name='Pago por mes y tipo de producto' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:manufacturer_country:nk]' type-v2='filter' w='9656' x='89861' y='3996'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='2997' id='12' name='Pago por mes y tipo de producto' pane-specification-id='0' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:product_type:nk]' type-v2='color' w='9656' x='89861' y='14109'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='10113' id='14' name='Pago por tipo primario y forma de pago' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:identity_type:nk]' type-v2='filter' w='9656' x='89861' y='17106'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='2997' id='15' name='Pago por tipo primario y forma de pago' pane-specification-id='0' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:payment_form:nk]' type-v2='color' w='9656' x='89861' y='27219'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1500' minheight='1500' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='23' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98002' id='22' param='vert' type-v2='layout-flow' w='99034' x='483' y='999'>
+                <zone fixed-size='280' h='49001' id='9' is-fixed='true' name='Pago recibido en USD por país' w='44689' x='483' y='999'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49001' id='3' is-fixed='true' name='Pago hecho en USD por país' w='44689' x='45172' y='999'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='2997' id='8' name='Pago hecho en USD por país' pane-specification-id='0' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[sum:payment_amount:qk]' type-v2='color' w='9656' x='89861' y='999'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='10113' id='11' mode='checkdropdown' name='Pago por mes y tipo de producto' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:manufacturer_country:nk]' type-v2='filter' w='9656' x='89861' y='3996'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49001' id='10' is-fixed='true' name='Pago por mes y tipo de producto' w='44689' x='483' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='2997' id='12' name='Pago por mes y tipo de producto' pane-specification-id='0' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:product_type:nk]' type-v2='color' w='9656' x='89861' y='14109'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='10113' id='14' mode='checkdropdown' name='Pago por tipo primario y forma de pago' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:identity_type:nk]' type-v2='filter' w='9656' x='89861' y='17106'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49001' id='13' is-fixed='true' name='Pago por tipo primario y forma de pago' w='44689' x='45172' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='2997' id='15' name='Pago por tipo primario y forma de pago' pane-specification-id='0' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:payment_form:nk]' type-v2='color' w='9656' x='89861' y='27219'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{8588829E-C1A0-455F-A9FC-6B9E81033169}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Pago recibido en USD por país'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='173'>
+            <card pane-specification-id='0' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[sum:payment_amount:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:address_country:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{35540DA1-987E-4EE2-9523-DC75644822F7}' />
+    </window>
+    <window class='worksheet' name='Pago hecho en USD por país'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='173'>
+            <card pane-specification-id='0' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[sum:payment_amount:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:address_country:nk]</field>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:manufacturer_country:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{FD77990F-0587-4B65-A61C-0C05B22D7BAC}' />
+    </window>
+    <window class='worksheet' name='Pago por mes y tipo de producto'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='172'>
+            <card param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:manufacturer_country:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:product_type:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:address_country:nk]</field>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:identity_type:nk]</field>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:manufacturer_country:nk]</field>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:payment_month:nk]</field>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:primary_type:nk]</field>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:product_type:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{E83550EA-C63E-4C95-A8B7-B478E86CD7AD}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Hoja 6'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='173'>
+            <card pane-specification-id='0' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:product_type:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:payment_number:ok]</field>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:product_type:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{78EC2D81-5037-4A21-8AEA-6156B490BD96}' />
+    </window>
+    <window class='worksheet' name='Pago por tipo primario y forma de pago'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='172'>
+            <card param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:identity_type:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:payment_form:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:identity_type:nk]</field>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:indicator_related_product:nk]</field>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:payment_form:nk]</field>
+            <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:primary_type:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{D8D223D5-FCC5-432B-9140-257878739EF0}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Pago hecho en USD por país'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Pago por mes y tipo de producto'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:product_type:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Pago por tipo primario y forma de pago'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0m21587023a0ep19sh0dh0j8uxxa].[none:payment_form:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Pago recibido en USD por país'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{D41384CE-4622-4D13-99BF-A2B5D65AC0E3}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Hoja 6' width='192'>
+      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
+      AElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Pago por tipo primario y forma de pago' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAYBUlEQVR4nO3dSYwmaX7X8e8Ty7vvuWdlVlXW0nRXV3f13oMb3OPGFpYlI8TBggM+WEhI
+      HMwNW5zGEhcuBg6WkBAcLCFLyNggJBZrYDxMD91Dt8e9Vu77/r757ntsD4fMyqycrmQ6K7My
+      qyr+H6lUGe8byxPvG794I56IJx6ltdYIEVLGZRdAiMskARChJgF4zgW+y872Nq1O7/C1WmUP
+      N/j283D7Xba3t9nZLeKfYrpngXXZBRBPVru6zH/8k4+IWB6/9nd+nW6lTqdfZ8zXbK6vY8di
+      9H2T2+NZPp9e4rW33qCxV6TRDbh1a4LSTpVMLOC//NEfMvz6L/LqDYer4wWKu1XKlSLRzAgT
+      eZvPpld58603iFrP1j5VAvCc01oT+AGRdIqZT35AP34Tu7lAr7pHL3WNxZ/eJxrxGEm8Squ0
+      yPd/4LM09xXvv36dH64vYWSv8ktv3uLl21Ncffc7zH7/j9lezqJiaUpdk+7n/5OPvC4jg1k+
+      /GmGv/HOC5e9yqfybMVVPJYbL93jN//+bxCPpXj3ndcwD14fHBxmYHCAVCLO15//JToWR/k+
+      t156ldfefY+PfvRjXn/5+rF5vffeW/z3H89wZzLH1uo8ncBmMBOn3NaMDWUvfN3OSkk16PPt
+      wderlELrAFCgNSi1//7+SIDG9wNM0wIF1e1lPp7e4tc++GsoBToIQCnW5z5juW7z5rUoP93S
+      vHfvNoYCx3GIRCKog/k+Ky48AFprtNYYhvz4iMt3KVuh/OiIp4XshkWoSQBEqEkARKhJAESo
+      SQBEqEkARKjJrRAiVGbW9vhvHy8cDksARKjsVtr8+Wcrh8OnDoDTbfLxx5/xzvvvUdtYYa/Z
+      Z2rqKguzs2gzztXRDGvbe2QLo7R2Fpl85V3c0jplz+TFqcnzXBchzuzUAYjE01wZGSDQsLK+
+      RmFwjOZeifzETSLtHVZLLV599VUW5+eIJNPsbW0ReH0s0yQIgsN/cjVYXIYg8I8Nn+kQKJ0d
+      4Mb1CWZmprGDGF7PxcbAcV1cD6J2nKCzh5EeAa+DYRgopVBKYZrmz1+AEOfMMI5vd6cOQK9V
+      o6c1W+tb3Lw+yfLaNjdfep1acYMgP8r1gRSLSytcnZpCeQ7aL2AmMgRO7+fPXIgLdil3gwZB
+      IL8A4lL88LNVfv8/fHQ4LNcBRKhJAESoSQBEqEkARKhJAESoSQBEqEkARKhJAESoSQBEqEkA
+      RKhJAESoSQBEqEkARKhJAESoSQBEqJ06AL7b49OffEo/0KA1X37yMS3XY+brL7g/t0S7XuLz
+      L75gq1hl/qvPabuaenGLpc2dJ1F+Ic7k9E0ilUk6EcPXmr2dNbxA0artER2YJNLZZW6jzCt3
+      77I4P4/WPjtbu/i9Jsoyj7UHljbB4jKcuU2wadlYpgEE7JRquL0WjWYbI2rh+wGK/Y4YgkBj
+      x9L47SIqlkNpB6UUhmFI/wDi0vzsdvdYbYKbvR7++g53771Gc6+IlR9kd3kRL5LhzpU0C3Pz
+      DI1NYvgO2ulg5Ybwu+3D3kO01s9cTyLieXF8u5M2wSJUpE2wEA+RAIhQkwCIUJMAiFCTAIhQ
+      kwCIUJMAiFCTAIhQkwCIUJMAiFCTAIhQkwCIUJMAiFCTAIhQkwCIUHusAHRaLXytcfsdVtc2
+      8LWmtrdDud4G7bO+uorjBTQbDQLAd/u0Ov1zLroQZ/dYHWX/5KNPefeD9+k0WuRTFnPT9/Gt
+      JJZTohKxyQ+NML+whFvbYPDW27jldbqmxZ1bt57EOgjx2B6ro+yrV0YASMZs5pc3mRjO0bbS
+      2O0+W024kctRKRWJ5EfpVLdRyiSikI6yxaU7c6P4XqvG+uYm/Xia1tYiycIoRGIUV1ZQaEaH
+      MsxMz2BGk9jaQ3erWCM38FtV6ShbXLozd5QdS+X47q/8yv7A1OTh67lcAZTCUIoR38cwzePN
+      j4fzj1NeIZ6o0z8X6AQPP25C9u7iWSHVoCLUJAAi1CQAItQkACLUJAAi1CQAItQkACLUJAAi
+      1CQAItQkACLUJAAi1CQAItROvBku8BwcbWJpl8CIELEkK+L5c0IAAj7/8//Ep+UUg+4mt97/
+      DV6ZzF5syYS4ACcEQHHr1XdQFRgrvM3AQObYu57rYloWOvDp9BySyQRur4s2bKK2SbvdJp5I
+      4vselm1D4OMFYFtym7R4upwYAOU2+fH/+YqrQyl+4YNfZSBpA/ttgj/88FO+88H7bMzNoAxF
+      PFWgtLeHoTWFfJKuqwmw6RaXGH/5F3D3VqkFJndv37zAVRPi5zvxHCCaSNGuVWgnFH5w9Hok
+      nubaQZtgZdrcvH6V+199weDVl4i0t9lsetx7+QUWF+ZIFkZolLYggJippU2wuHTfuk2wEc3z
+      5r0XCYIA2zxq3Oj2O1SqVSKVGp7TY3Nrg2RhmPLONqbfJZeMs7m1hRtYRE2ToFPGGrhO0KtJ
+      m2Bx6b51m2AjmuCVV15h4/4nbFe75BNpAJRhcuvOHQzLZuyFF2l2+uSyGbrtJtqwScRt6rUG
+      Y6NjEPigJ1GWjfblJFo8fU4MgN+t85//9I/puiZ/763o0QR2lHz+aDgf2f87kUofvpbLHzSA
+      Nx+qOjWkGlU8fU7cKvutMtH8VaZGUlRbvYsskxAX5sRfADMSx3fadPCIRc7t4RFCPFVOrgXK
+      jfFXX38ZV8NgKnrSaEI80048BGpvfs1fLFWwpLZGPMdODIBhR9ldXWB+fp6uG5w0mhDPtBMD
+      YJomfceh2+0SyPYvnlOPDIDWGsce5BffuEGv10Ou2Yrn1SMD4Her/It/+a+otjpM3H6d4bR9
+      0eUS4kI8MgBmPM/v/O7vMjkyxN76ffaa7kWXS4gL8chqUKUU0ViCe2+/x723L7pIQlycE64D
+      aOqrn/NVe4jR/gLdgde4e1Xu5RHPnxMDsFVuU1xfpxGN89fvpC62VEJckBOqQQ0mhlLs1PsY
+      ysf1pB5IPJ9OvBUils7TqRSpRjzcQAIgnk8nXwmO55gazXP92hSBfvSVMLfXZnN7l0BDo1Ki
+      1uyADtje3MT1A9qtFpr9J0y0e86TWgchHtuJvwDN7XncWJ7V6a9JTb7IaOabN8TNzi8wOpRn
+      cWGenm9guTuU4xGS2QLzC8s4lXWGXngHt7xG27B4WfoJFk+ZEwOQu/4Gb3S+oMtN7lzJPGIM
+      TcSAtc1dsuksucFB7PYOW024fnOQRrWCXRilXdlCYRKVfoLFU+Bbtwlub0/zP378JRNDKa5c
+      vc5A6ptXg3t9h1QygW+a7K4uY6AZHkwzMzODshJElAvdKtbwTfx2RdoEi0v3rdsE25EI/W4X
+      OKkKVPHq62/hBQGWaR4ky8AwFGOP6ieYwhmLLsT5OzEAntNj8vZdXntpjGT0hL21UoftBR5O
+      luzdxbPixFogK55H9cpsbm3hyHUA8Zw6OQDJAhMDcT75yf/lLz77ErkUIJ5HJwbA77VY3izx
+      S7/660ymAxr9iyyWEBfjxAAEXodyaZcf/eDPiI6/TC52kcUS4mKcHIBemxt3XiOqPWodeS6Q
+      eD6deDdo1bGZunadv/nd96RWRzy3Hv0L4DT4/oefsfjZjyi2A5RSjxxNiGfdowPgB9T2tlle
+      3+RP/ugP2W3IjWzi+fToQ6B4nt/+x799wUUR4uLJI5tFqEkARKhJAESoSQBEqEkARKidKQBa
+      B/R6PQKt8VwH1/NBa/oHr/mehwZ0EOD78oRd8fQ5U9cvq4tzuCrC+MgAs/MrKBTDgynqbQfT
+      TtLZXeDK3fdw91ao+hZ3b984r3ILcS7OFICd3W0KA6MUt3cYmpza7ye47nLv5b9y2E9wvfig
+      n+BA2gSLS/et2wR/G7ncIIWBPHvlMs1iEdPrkYlH2S0WcX1zv5/g7h5m4Rq6V5c2weLSfes2
+      wd/Grdu3qdZb3Lp9h26rhjbHSSei7O1VuH1rar+f4OAKyo5KP8HiqXSmAFiRGEND+w0F0tn8
+      4etDw0MHfz2UNjNylkUJ8URINagINQmACDUJgAg1CYAINQmACDUJgAg1CYAINQmACDUJgAg1
+      CYAINQmACDUJgAg1CYAINQmACDUJgAi1swVAa+a/+pyOF7A4+zVzy+s47RpffPElpWqLlflZ
+      er6mUy2xtrt3TkUW4vycqUFMrbRFrd4iUytBeox4Z5f7K23u3r3DwtwCut9ga6uE16mgLAs9
+      PHDYHjgI5CkR4uJpfXy7e/xfAO2zsr6N9nrUak2UoTAUBFqjUIDGjufw2iWUFUMesC6eRmf4
+      BTC498ab1HY3iQyOsTk/i2PHeWkyzfT0DIXhcazAQfdbWIVR/E4DpRSGYRAEAYYhpx/i4il1
+      fLt7/ACo/f18fnQCgBdeunP41t3s4EMjDu//l5JOxsTTR3bDItQkACLUJAAi1CQAItQkACLU
+      JAAi1M50JViIZ82rkUV+L/fvDoclACJUEq7HZKN9OCwBEKHiNZO0F64dDss5gAg1CYAINQmA
+      CDUJgAg1CYAINQmACLUzBaBRLTE3t0DX8dhaXWR9u4TvdpmdnqHR6bO7tYkXgNNuUKo2zqvM
+      QpybM10HMO04E8Oapbn7WKlh7HqRmdoeU1NTrCyv4rdL9FQCt7GLb1oM5TPnVW4hzsWZAuB2
+      m6yXWtwcH6LkxYhok1obopEopqGxM0P0m0WUYWMqLR1li0vn/8zDGM4UgNW1VSLJHH0zTnNj
+      HW3aTI2kmZ6+TzI7hK0ddLeONXgFv1OTjrLFpTON82oTDNx78zuHf+de2e8IWylFbnD8sM0w
+      7LcZJp86y6KEeCLO7V4gpdQj/xbiaSY3wz2ndist/um/+V+nnu7f/s7fegKleXpJAJ5TfqDZ
+      q3cuuxhPPbkQJkJNAiBCTQIgQk0CIEJNAiBCTQIgQk2qQcUT92efLPIHf/rJqaZ55cYw/+wf
+      fPCESnREfgHEU+mi7pWUAIhQO/cAeP029+/fp9bqsrW+ihtAr1ljp1w/70UJcWbnfg6wurrG
+      jVu3WF5cwe+Wccw0brNIYFqMDmTPe3EiRFzPP/U0pmlg/H9uzjz3AAQobMvGMDR2agCnWUSZ
+      EUwlvUI+i7bLTYLgdAfkQ7kkEfuovUdc9Rg1y6eax4D5zS61/tHv/1eKtfYjxj7Z7/3Wd3nt
+      1uiJ7597AEYHskxP3yedH8HSDvQaWIMj+G05BHoW/ZN//X0a7f6ppvnn//CXefHaUT9xb7S2
+      mFo73Z2p0eRd4G+faprHce4BSA+M8XJh9KEGMeP7b2ST572oc9Xo9HHd0/3EJmMRYtHzr0lu
+      dvo4pyxLImYTj9qHw0N+kz+o/PvTLVgp4O8ee+m3+v8bp9c81WxG9dvAUQC0bxL0o6eaR+DY
+      33jtXXOWhlE91XzyvHVsePdGhB/+Zu5wWOkLbJz7cHvgs3aTeh5drWqtD8uyU2nR6bmnmn4g
+      GyebjJ1bt68P5rNbbdPuOqeatpCJk0sdlUW7Lu7m1qnLELl+7diws74O/ukOX62xUYxo9LAs
+      frOJX66cah4qFsUeHSUIgsNmtO7GBvqU5wHWyDBGPH5YlsBrEfR3j5ZzkQGA4xvdWZx3AKQs
+      5+88yvJwAJ5EWS48AA/0Oi2MSAJTe/jKxNQBmCateo3AsMimEpTLFbL5PO1mE40incliW0cr
+      EQQe5b0quUKBdrOONmxSMYtmp082m6HdbOD5AbFEEts08D2HTrdPOpM7Np9Oq44TWMRtaHf7
+      JJIpnF4bw44RtRTNVgcMk0wyjmGaNOoNDCtCJv3wYZ2m1agRmDHiEQvbtnFdF9CYpkmjViea
+      TBOPWjSqFbQdJ5tKfONz8Zwe1UaHXC6DaZoYaBwvIPBcorE4nueiFBiGhed0aXQcBvLZYxtI
+      r9Oi70EmnQLtUyqVyBaGiNoG9WoFMxLHc3oEWpHKZOg2qqhokkwyfqwczXaPTDaLaUC1vIcV
+      T5NOxOi2GvQCA1N7B59vCuX1aDv6oCxHn0mzUcewYiQTMTynx161ydDQIAYB5XKZZCpFt9tD
+      KZNsNkW5VCJdGCL20Em05/Zptrqks1ksA+qV8mF5e+0mHQ9sfFw/IBZPYgQOzZ7PYCHHw7np
+      djvEYnF04OF4msDrY37ve9/73mNuw2cye/8zWn0DXS1yv1gm0qzTi9gUiyUy6Qybq4tEk2k8
+      LyBobrPeMhkupDGNozWau/8VsXQGFbhs71T3P8CNDVQixurKBvlchvmFOUZGhlhaWKPRrJFO
+      Z4hEo4fz6TZKLG1WSSVjFDc3SaTTRCIGq0sb9FoVAjtFZXOOID5MZ2cZbVusldoUMgkikaPj
+      1NbeFmvlHql4lN3tTfKFArOzc7TrZaIJm62tJrvb68QjAVvVPp3yJmZ6kJh9FEQduHz19SzZ
+      bJpKtYIdSRHxm8xs1iguf4UXybKzsUq/00RFY8zPLpLOpknE48cCsLS4iKV81nartCo7WPEU
+      KysrmG6bmqOI2hZGp8jcXkDcb7DXDqgXN4lnBogc7Bh2lpbwojYLC6vEdIdKV1HdXsWOmCxv
+      VcgkY5hKM7e0wuhAkpnFbaK6RcOLkk0+ON73WZxfwe1UaXoWGysLZNNx1rYq1Etb2Ik0pmGw
+      sbZMJJmjvLWKEU+zurzM8OgID9aotLxMLxZhYW6JpOmw0/BpFtcxIhGW1otkUwks02B2YYGR
+      wQwzC5vEjR6VrkEufRTqLz/9EJUepVlcZn23TadRvpwrwdpt03YsquVdtDYYykTZrbbRWlPd
+      K1IqVxkeHmRncxMngEw6STyZxjaPF9c3bIYH9zeiyl6RUqWG5/ZZXV0jnkyTSmeIx+PEojZB
+      EOzvXavVY4e09Xqd8YlJCrksTr/Dzs4OXcelXilRbvZIJhOkEnFS6fTB9XlNs1Gj2ekeK0u5
+      2OD6zavksmka1RIzMzNUm10CHaAJKG5t4GDRqtcYn5jkypVhGtXjVXpBv00sO8jAwMBBtfH+
+      8oJAkyqM0trbwvV9tA7wezUS+QmGBgrfODwwTJuR8avgdun7itHhIaIRi3qjz+TEOLlshkw6
+      RTyZot3tMjkxzvhggWa39/BcyA0Ok7ENKo0uVybGGRvJsbK4y8TUNQr5HOl0mng8gepWyFy5
+      wcTUNdo/c6wfica5duMGzVoJO5JmcHgcFXTxtMXo0CCZdJpEIk46naIXwNjwILmIjfPQcYnW
+      iuzAELmYxV61xZVrE0yOF1hd3mFscpJCPnf4XZtOg/TIVcavTtKr1Y6VJT00RmN3g44LyYhB
+      r928nAAUt3cYGB4maUOz5zE4PkllZwNQmJaFYRg4rkc8kaBSPqo/7jbqdPoulcr+h2z6febm
+      52n1vP3plIEVSXDrxlU6nQ4/W30diaeZmprCoke90aFcLpPL5lien2F1YwelFJZlgYahsUkG
+      MjE63W9WAQ6PTTA2NEClXKbbqtHuewyMZJn+4ms2tkukcoO8+OKLD+0JFVdv3CRpupjxDMvz
+      sywtb5HLRShXm5QP1tGIJumWt1lYXMR1XFaWl4+qIJXi2vgA6zuVg3HzNEuLzC2t0qyV6fe6
+      lA/aAPfadeZmZ7BiKaKGz8LSMl3HJ5uNMX1/hp3SUU1KLp1ifn6ele0S6aiiXGtTLpcJ/D5L
+      83O0A0Uhm2Bhbp7VzTJTt0ZZvD/N6vo2Dz7eSG6UvaWvmZ+eIzWUp1ypHq5TbW+Xmek5coUR
+      nG6V5aUFlJXAVi6zc/PUW0ehixuahaVlKn0Pt1al6/Sp1hrowGF5fp6mpxkspFicmWNxtcTU
+      zTHWFmZZWdvkwT7NTg9RXZtjYXaeRCFPuVyhUikfPIjNQnlNrPjBI3wM43LOAR6c2IBG6/2C
+      aN9HGQa+56GVwjQUjuMRiUbYHxOU1qDU4cmi1gGO42LbEQJ/fzrLMMAw0EGAUvvjGIY6vJiz
+      P50+uNlKYxgKz3UJMLAMhR8EBw/tUii1f3Kq9j8t0MH+8gFDqf31AB4caHqeC8rENNR+jcPB
+      U8gO99Bao5XCd10wDGzTJNBH5dr/bHxc18e2LXzfPyzLg7L6frB/ZVMpdLB/3GtbFkoptOZg
+      HJ9Aa6yDh485Th/LjmAohes6GKaNZSgC9u+FcV0HDAvLNA4/F2B/+ZaFOhhHGRa2ZeJ5LoFW
+      2JZ5+F34nosXQMS2Dp/6ZxgKz/PZ37GZ6MDHcT2ikQigD7870IefkdPvY0X2v3N18F0rwHuo
+      LN5BeW3LxPdcfA22baMf1Do9oiwPz+vBNqR1cHknwUI8DZ6O+jIhLokEQISaBECE2v8DOUar
+      mKsV/G4AAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
